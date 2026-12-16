@@ -1,0 +1,8 @@
+{
+  "labelEn": "Everything Media",
+  "author": "mcxen",
+  "description": "接入任意局域网/公网 Everything HTTP Server，支持多源聚合搜索、视频/音乐 Range 直链播放、同目录图集相册与媒体文件夹选集播放",
+  "descriptionEn": "Connect any LAN or remote Everything HTTP Server with multi-source search, Range video/audio playback, folder galleries, and media folder playlists",
+  "tags": ["局域网", "Everything", "本地媒体库", "图集相册", "多源聚合"],
+  "tagsEn": ["LAN", "Everything", "Media Library", "Gallery", "Multi-Source"]
+}

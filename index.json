@@ -1,0 +1,78 @@
+{
+  "plugins": [
+    {
+      "id": "everything",
+      "name": "Everything",
+      "label": "Everything 媒体库",
+      "labelEn": "Everything Media",
+      "version": "0.3.0",
+      "author": "mcxen",
+      "description": "接入任意局域网/公网 Everything HTTP Server，支持多源聚合搜索、视频/音乐 Range 直链播放、同目录图集相册与媒体文件夹选集播放",
+      "descriptionEn": "Connect any LAN or remote Everything HTTP Server with multi-source search, Range video/audio playback, folder galleries, and media folder playlists",
+      "group": "vod_drama",
+      "accentColor": "#2F6FEB",
+      "capabilities": [
+        "home",
+        "catalog",
+        "detail",
+        "search",
+        "suggest",
+        "cookie_auth"
+      ],
+      "tags": [
+        "局域网",
+        "Everything",
+        "本地媒体库",
+        "图集相册",
+        "多源聚合"
+      ],
+      "tagsEn": [
+        "LAN",
+        "Everything",
+        "Media Library",
+        "Gallery",
+        "Multi-Source"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/mcxen/mydouyin-plugins/main/everything/icon.png",
+      "downloadUrl": "https://raw.githubusercontent.com/mcxen/mydouyin-plugins/main/dist/everything-0.3.0.mdp",
+      "sha256": "7f7cbe85b40de017565f4cce766c6f448d3ac7d3ba6ac4b10f1d1f411ad22a8b"
+    },
+    {
+      "id": "smb",
+      "name": "MySMB",
+      "label": "SMB 共享",
+      "labelEn": "SMB Share",
+      "version": "0.1.0",
+      "author": "mcxen",
+      "description": "通过内置纯 Go SMB2/SMB3 轻量桥接接入任意局域网 NAS / Windows / macOS SMB 共享，支持多共享聚合搜索、视频/音乐 Range 206 直链播放、媒体目录选集与同目录图集相册",
+      "descriptionEn": "Connect LAN NAS, Windows, or macOS SMB2/SMB3 shares via a lightweight Go bridge with multi-share search, Range 206 video/audio playback, media folder playlists, and photo album galleries",
+      "group": "vod_drama",
+      "accentColor": "#0284C7",
+      "capabilities": [
+        "home",
+        "catalog",
+        "detail",
+        "search",
+        "suggest",
+        "cookie_auth"
+      ],
+      "tags": [
+        "SMB",
+        "NAS",
+        "局域网",
+        "本地媒体库",
+        "图集相册"
+      ],
+      "tagsEn": [
+        "SMB",
+        "NAS",
+        "LAN",
+        "Media Library",
+        "Gallery"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/mcxen/mydouyin-plugins/main/smb/icon.png",
+      "downloadUrl": "https://raw.githubusercontent.com/mcxen/mydouyin-plugins/main/dist/smb-0.1.0.mdp",
+      "sha256": "178cf14b6a2d9cb8eec4382de0f94c159e7b4bc1598b9a3ea18b577064b31d67"
+    }
+  ]
+}

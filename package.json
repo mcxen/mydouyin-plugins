@@ -1,0 +1,13 @@
+{
+  "name": "mcxen-mydouyin-plugins",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript plugins for the MyDouyin moejs runtime",
+  "scripts": {
+    "build": "python3 scripts/build-market.py",
+    "check": "python3 scripts/build-market.py --check",
+    "test:everything": "node --experimental-strip-types everything/test/harness.ts",
+    "test:smb": "node --experimental-strip-types smb/test/harness.ts",
+    "test": "npm run test:everything && npm run test:smb"
+  }
+}

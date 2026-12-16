@@ -1,6 +1,6 @@
 {
   "id": "everything",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "name": "Everything",
   "label": "Everything 媒体库",
   "aliases": ["everything", "ev", "媒体库", "本地媒体"],
@@ -10,27 +10,176 @@
   "entry": "plugin.ts",
   "icon": "icon.svg",
   "iconPng": "icon.png",
-  "searchHint": "搜索 Everything 索引里的视频、音乐文件（如 电影名、歌手名、扩展名）…",
+  "searchHint": "搜索 Everything 里的视频、音乐、图片或目录（如 电影名、歌手名、扩展名）…",
   "network": {
     "baseUrl": "http://10.0.0.2:4321",
     "proxyPolicy": "direct",
-    "allowedHosts": ["10.0.0.2"]
+    "allowedHosts": ["*"]
   },
-  "capabilities": ["home", "catalog", "detail", "search", "suggest"],
+  "capabilities": [
+    "home",
+    "catalog",
+    "detail",
+    "search",
+    "suggest",
+    "cookie_auth"
+  ],
   "channels": [
-    { "id": "videos", "title": "视频", "kind": "grid", "filters": [
-      { "key": "sort", "label": "排序", "options": [
+    { "id": "home", "title": "推荐", "kind": "shelves" },
+    {
+      "id": "videos",
+      "title": "视频",
+      "kind": "grid",
+      "filters": [
+        {
+          "key": "sort",
+          "label": "排序",
+          "options": [
+            { "value": "date_modified", "label": "最近修改" },
+            { "value": "size", "label": "文件大小" },
+            { "value": "name", "label": "文件名" }
+          ]
+        },
+        {
+          "key": "ext",
+          "label": "格式",
+          "options": [
+            { "value": "", "label": "全部" },
+            { "value": "mp4", "label": "MP4" },
+            { "value": "mkv", "label": "MKV" },
+            { "value": "mov", "label": "MOV" },
+            { "value": "avi", "label": "AVI" },
+            { "value": "webm", "label": "WebM" },
+            { "value": "ts", "label": "TS" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "title": "音乐",
+      "kind": "grid",
+      "filters": [
+        {
+          "key": "sort",
+          "label": "排序",
+          "options": [
+            { "value": "date_modified", "label": "最近修改" },
+            { "value": "size", "label": "文件大小" },
+            { "value": "name", "label": "文件名" }
+          ]
+        },
+        {
+          "key": "ext",
+          "label": "格式",
+          "options": [
+            { "value": "", "label": "全部" },
+            { "value": "flac", "label": "FLAC" },
+            { "value": "mp3", "label": "MP3" },
+            { "value": "m4a", "label": "M4A" },
+            { "value": "wav", "label": "WAV" },
+            { "value": "ogg", "label": "OGG" },
+            { "value": "opus", "label": "OPUS" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "images",
+      "title": "图片",
+      "kind": "grid",
+      "filters": [
+        {
+          "key": "sort",
+          "label": "排序",
+          "options": [
+            { "value": "date_modified", "label": "最近修改" },
+            { "value": "size", "label": "文件大小" },
+            { "value": "name", "label": "文件名" }
+          ]
+        },
+        {
+          "key": "ext",
+          "label": "格式",
+          "options": [
+            { "value": "", "label": "全部" },
+            { "value": "jpg", "label": "JPG" },
+            { "value": "png", "label": "PNG" },
+            { "value": "webp", "label": "WebP" },
+            { "value": "gif", "label": "GIF" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dirs",
+      "title": "媒体目录",
+      "kind": "grid",
+      "filters": [
+        {
+          "key": "sort",
+          "label": "排序",
+          "options": [
+            { "value": "date_modified", "label": "最近修改" },
+            { "value": "name", "label": "文件夹名" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "albums",
+      "title": "相册目录",
+      "kind": "grid",
+      "filters": [
+        {
+          "key": "sort",
+          "label": "排序",
+          "options": [
+            { "value": "date_modified", "label": "最近修改" },
+            { "value": "name", "label": "文件夹名" }
+          ]
+        }
+      ]
+    }
+  ],
+  "routes": [
+    { "id": "local", "name": "Everything 直链", "providerId": "local" }
+  ],
+  "catalogFilters": [
+    {
+      "key": "kind",
+      "label": "类型",
+      "options": [
+        { "value": "", "label": "全部媒体" },
+        { "value": "videos", "label": "视频" },
+        { "value": "music", "label": "音乐" },
+        { "value": "images", "label": "图片" },
+        { "value": "dirs", "label": "媒体目录" },
+        { "value": "albums", "label": "相册目录" }
+      ]
+    },
+    {
+      "key": "sort",
+      "label": "排序",
+      "options": [
         { "value": "date_modified", "label": "最近修改" },
         { "value": "size", "label": "文件大小" },
         { "value": "name", "label": "文件名" }
-      ]}
-    ]},
-    { "id": "music", "title": "音乐", "kind": "grid", "filters": [
-      { "key": "sort", "label": "排序", "options": [
-        { "value": "date_modified", "label": "最近修改" },
-        { "value": "size", "label": "文件大小" },
-        { "value": "name", "label": "文件名" }
-      ]}
-    ]}
+      ]
+    },
+    {
+      "key": "ext",
+      "label": "格式",
+      "options": [
+        { "value": "", "label": "全部" },
+        { "value": "mp4", "label": "MP4" },
+        { "value": "mkv", "label": "MKV" },
+        { "value": "mov", "label": "MOV" },
+        { "value": "mp3", "label": "MP3" },
+        { "value": "flac", "label": "FLAC" },
+        { "value": "jpg", "label": "JPG" },
+        { "value": "png", "label": "PNG" }
+      ]
+    }
   ]
 }
