@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0EA5E9"/>
-      <stop offset="100%" stop-color="#0369A1"/>
-    </linearGradient>
-  </defs>
-  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
-  <rect x="24" y="28" width="80" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.95"/>
-  <circle cx="38" cy="42" r="4.5" fill="#0284C7"/>
-  <rect x="50" y="38.5" width="42" height="7" rx="3.5" fill="#BAE6FD"/>
-  <rect x="24" y="64" width="80" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.88"/>
-  <circle cx="38" cy="78" r="4.5" fill="#0EA5E9"/>
-  <rect x="50" y="74.5" width="32" height="7" rx="3.5" fill="#BAE6FD"/>
-  <path d="M64 92v12M42 104h44" stroke="#E0F2FE" stroke-width="6" stroke-linecap="round"/>
-  <circle cx="64" cy="104" r="6" fill="#FFFFFF"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><defs><linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%"><stop offset="0%" stop-color="#0EA5E9"/><stop offset="100%" stop-color="#0369A1"/></linearGradient></defs><rect width="128" height="128" fill="url(#bg)" rx="28"/><rect width="80" height="28" x="24" y="28" fill="#FFF" fill-opacity=".95" rx="8"/><circle cx="38" cy="42" r="4.5" fill="#0284C7"/><rect width="42" height="7" x="50" y="38.5" fill="#BAE6FD" rx="3.5"/><rect width="80" height="28" x="24" y="64" fill="#FFF" fill-opacity=".88" rx="8"/><circle cx="38" cy="78" r="4.5" fill="#0EA5E9"/><rect width="32" height="7" x="50" y="74.5" fill="#BAE6FD" rx="3.5"/><path stroke="#E0F2FE" stroke-linecap="round" stroke-width="6" d="M64 92v12M42 104h44"/><circle cx="64" cy="104" r="6" fill="#FFF"/></svg>
