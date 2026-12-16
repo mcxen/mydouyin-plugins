@@ -12,6 +12,7 @@
   "include": [
     "types/**/*.d.ts",
     "everything/plugin.ts",
-    "smb/plugin.ts"
+    "smb/plugin.ts",
+    "cum-st/plugin.ts"
   ]
 }

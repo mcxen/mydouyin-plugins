@@ -8,6 +8,7 @@
     "check": "python3 scripts/build-market.py --check",
     "test:everything": "node --experimental-strip-types everything/test/harness.ts",
     "test:smb": "node --experimental-strip-types smb/test/harness.ts",
-    "test": "npm run test:everything && npm run test:smb"
+    "test:cum-st": "node --experimental-strip-types cum-st/test/harness.ts",
+    "test": "npm run test:everything && npm run test:smb && npm run test:cum-st"
   }
 }

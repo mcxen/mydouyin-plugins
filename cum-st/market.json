@@ -1,0 +1,8 @@
+{
+  "labelEn": "cum.st",
+  "author": "mcxen",
+  "description": "接入 cum.st（OnlyHaven）公开 API：支持创作者目录/主页浏览、视频多清晰度（原画/720P/240P）播放、高清图集翻阅、创作者与作品联合搜索，以及自定义订阅创作者列表",
+  "descriptionEn": "Browse cum.st (OnlyHaven) creators and posts with multi-quality video playback (Original/720p/240p), photo galleries, creator & post search, and custom creator subscriptions",
+  "tags": ["创作者", "作品聚合", "多清晰度视频", "图集相册", "订阅源"],
+  "tagsEn": ["Creators", "Posts", "Multi-Quality Video", "Gallery", "Subscriptions"]
+}

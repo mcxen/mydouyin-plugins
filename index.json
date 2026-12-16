@@ -1,6 +1,43 @@
 {
   "plugins": [
     {
+      "id": "cum-st",
+      "name": "CumSt",
+      "label": "cum.st",
+      "labelEn": "cum.st",
+      "version": "0.1.0",
+      "author": "mcxen",
+      "description": "接入 cum.st（OnlyHaven）公开 API：支持创作者目录/主页浏览、视频多清晰度（原画/720P/240P）播放、高清图集翻阅、创作者与作品联合搜索，以及自定义订阅创作者列表",
+      "descriptionEn": "Browse cum.st (OnlyHaven) creators and posts with multi-quality video playback (Original/720p/240p), photo galleries, creator & post search, and custom creator subscriptions",
+      "group": "vod_drama",
+      "accentColor": "#EC4899",
+      "capabilities": [
+        "home",
+        "catalog",
+        "detail",
+        "search",
+        "suggest",
+        "cookie_auth"
+      ],
+      "tags": [
+        "创作者",
+        "作品聚合",
+        "多清晰度视频",
+        "图集相册",
+        "订阅源"
+      ],
+      "tagsEn": [
+        "Creators",
+        "Posts",
+        "Multi-Quality Video",
+        "Gallery",
+        "Subscriptions"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/mcxen/mydouyin-plugins/main/cum-st/icon.png",
+      "downloadUrl": "https://raw.githubusercontent.com/mcxen/mydouyin-plugins/main/dist/cum-st-0.1.0.mdp",
+      "sha256": "6ba356379c6c28aad2de34259e897f03bcbe50dcf31471914a15f9d63a117b52"
+    },
+    {
       "id": "everything",
       "name": "Everything",
       "label": "Everything 媒体库",

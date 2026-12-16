@@ -1,0 +1,219 @@
+{
+  "id": "cum-st",
+  "version": "0.1.0",
+  "name": "CumSt",
+  "label": "cum.st",
+  "aliases": ["cum-st", "cumst", "cum.st", "onlyhaven", "创作者"],
+  "group": "vod_drama",
+  "accentColor": "#EC4899",
+  "isVertical": false,
+  "entry": "plugin.ts",
+  "icon": "icon.svg",
+  "iconPng": "icon.png",
+  "searchHint": "搜索创作者、作品关键词，或粘贴 cum.st 链接（如 patreon/6255090）…",
+  "network": {
+    "baseUrl": "https://cum.st",
+    "proxyPolicy": "system",
+    "allowedHosts": ["cum.st", "*.cum.st", "cdn.cum.st", "img.cum.st"],
+    "imageReferer": "https://cum.st/"
+  },
+  "capabilities": [
+    "home",
+    "catalog",
+    "detail",
+    "search",
+    "suggest",
+    "cookie_auth"
+  ],
+  "channels": [
+    { "id": "home", "title": "推荐", "kind": "shelves" },
+    {
+      "id": "creators",
+      "title": "创作者",
+      "kind": "grid",
+      "filters": [
+        {
+          "key": "area",
+          "label": "平台",
+          "options": [
+            { "value": "", "label": "全部平台" },
+            { "value": "onlyfans", "label": "OnlyFans" },
+            { "value": "fansly", "label": "Fansly" },
+            { "value": "patreon", "label": "Patreon" }
+          ]
+        },
+        {
+          "key": "sort",
+          "label": "排序",
+          "options": [
+            { "value": "bookmarked", "label": "最多收藏" },
+            { "value": "updated", "label": "最近更新" },
+            { "value": "post_count", "label": "作品最多" },
+            { "value": "indexed", "label": "最新收录" },
+            { "value": "name", "label": "名称" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "popular",
+      "title": "热门作品",
+      "kind": "grid",
+      "filters": [
+        {
+          "key": "period",
+          "label": "榜单",
+          "options": [
+            { "value": "day", "label": "今日热门" },
+            { "value": "week", "label": "本周热门" },
+            { "value": "month", "label": "本月热门" }
+          ]
+        },
+        {
+          "key": "type",
+          "label": "媒体",
+          "options": [
+            { "value": "media", "label": "全部媒体" },
+            { "value": "videos", "label": "视频" },
+            { "value": "photos", "label": "图集" },
+            { "value": "audio", "label": "音频" }
+          ]
+        },
+        {
+          "key": "area",
+          "label": "平台",
+          "options": [
+            { "value": "", "label": "全部平台" },
+            { "value": "onlyfans", "label": "OnlyFans" },
+            { "value": "fansly", "label": "Fansly" },
+            { "value": "patreon", "label": "Patreon" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "videos",
+      "title": "视频作品",
+      "kind": "grid",
+      "filters": [
+        {
+          "key": "area",
+          "label": "平台",
+          "options": [
+            { "value": "", "label": "全部平台" },
+            { "value": "onlyfans", "label": "OnlyFans" },
+            { "value": "fansly", "label": "Fansly" },
+            { "value": "patreon", "label": "Patreon" }
+          ]
+        },
+        {
+          "key": "sort",
+          "label": "排序",
+          "options": [
+            { "value": "popular", "label": "最多收藏" },
+            { "value": "recent", "label": "最新发布" },
+            { "value": "imported", "label": "最新收录" },
+            { "value": "videos", "label": "视频优先" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "photos",
+      "title": "图集作品",
+      "kind": "grid",
+      "filters": [
+        {
+          "key": "area",
+          "label": "平台",
+          "options": [
+            { "value": "", "label": "全部平台" },
+            { "value": "onlyfans", "label": "OnlyFans" },
+            { "value": "fansly", "label": "Fansly" },
+            { "value": "patreon", "label": "Patreon" }
+          ]
+        },
+        {
+          "key": "sort",
+          "label": "排序",
+          "options": [
+            { "value": "popular", "label": "最多收藏" },
+            { "value": "recent", "label": "最新发布" },
+            { "value": "attachments", "label": "图片最多" },
+            { "value": "imported", "label": "最新收录" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "posts",
+      "title": "全部作品",
+      "kind": "grid",
+      "filters": [
+        {
+          "key": "area",
+          "label": "平台",
+          "options": [
+            { "value": "", "label": "全部平台" },
+            { "value": "onlyfans", "label": "OnlyFans" },
+            { "value": "fansly", "label": "Fansly" },
+            { "value": "patreon", "label": "Patreon" }
+          ]
+        },
+        {
+          "key": "sort",
+          "label": "排序",
+          "options": [
+            { "value": "recent", "label": "最新发布" },
+            { "value": "popular", "label": "最多收藏" },
+            { "value": "imported", "label": "最新收录" },
+            { "value": "attachments", "label": "附件最多" }
+          ]
+        }
+      ]
+    }
+  ],
+  "routes": [
+    { "id": "auto", "name": "智能优选", "providerId": "" },
+    { "id": "original", "name": "原画", "providerId": "original" },
+    { "id": "720p", "name": "720P", "providerId": "720p" },
+    { "id": "240p", "name": "240P 省流", "providerId": "240p" }
+  ],
+  "catalogFilters": [
+    {
+      "key": "kind",
+      "label": "板块",
+      "options": [
+        { "value": "", "label": "热门作品" },
+        { "value": "creators", "label": "创作者" },
+        { "value": "videos", "label": "视频作品" },
+        { "value": "photos", "label": "图集作品" },
+        { "value": "posts", "label": "最新作品" }
+      ]
+    },
+    {
+      "key": "area",
+      "label": "平台",
+      "options": [
+        { "value": "", "label": "全部平台" },
+        { "value": "onlyfans", "label": "OnlyFans" },
+        { "value": "fansly", "label": "Fansly" },
+        { "value": "patreon", "label": "Patreon" }
+      ]
+    },
+    {
+      "key": "sort",
+      "label": "排序",
+      "options": [
+        { "value": "popular", "label": "热门 / 收藏" },
+        { "value": "recent", "label": "最近更新" },
+        { "value": "videos", "label": "视频优先" },
+        { "value": "attachments", "label": "附件最多" }
+      ]
+    }
+  ],
+  "open": {
+    "urlHosts": ["cum.st"],
+    "searchQueryParams": ["q", "query"]
+  }
+}

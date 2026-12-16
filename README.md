@@ -6,6 +6,7 @@ MyDouyin（基于纯 Go `moejs` 插件运行时）第三方插件仓库，同时
 |---|---|---|
 | [`everything/`](./everything) | `0.3.0` | 接入任意局域网 / 公网 **Everything HTTP Server**：多源聚合、视频/音乐 Range 直链播放、同目录图集相册、媒体目录选集 |
 | [`smb/`](./smb) | `0.1.0` | 配套纯 Go SMB2/SMB3 轻量桥接，接入局域网 **NAS / Windows / macOS SMB 共享**：多共享聚合、Range 206 流式播放、媒体目录选集与相册图集 |
+| [`cum-st/`](./cum-st) | `0.1.0` | 接入 **cum.st（OnlyHaven）** 公开 API：支持创作者目录/主页、多清晰度视频播放、高清图集画廊、直链搜索与自定义订阅创作者置顶 |
 
 ## 安装
 
