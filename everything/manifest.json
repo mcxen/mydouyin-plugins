@@ -1,0 +1,36 @@
+{
+  "id": "everything",
+  "version": "0.1.0",
+  "name": "Everything",
+  "label": "Everything 媒体库",
+  "aliases": ["everything", "ev", "媒体库", "本地媒体"],
+  "group": "vod_drama",
+  "accentColor": "#2F6FEB",
+  "isVertical": false,
+  "entry": "plugin.ts",
+  "icon": "icon.svg",
+  "iconPng": "icon.png",
+  "searchHint": "搜索 Everything 索引里的视频、音乐文件（如 电影名、歌手名、扩展名）…",
+  "network": {
+    "baseUrl": "http://10.0.0.2:4321",
+    "proxyPolicy": "direct",
+    "allowedHosts": ["10.0.0.2"]
+  },
+  "capabilities": ["home", "catalog", "detail", "search", "suggest"],
+  "channels": [
+    { "id": "videos", "title": "视频", "kind": "grid", "filters": [
+      { "key": "sort", "label": "排序", "options": [
+        { "value": "date_modified", "label": "最近修改" },
+        { "value": "size", "label": "文件大小" },
+        { "value": "name", "label": "文件名" }
+      ]}
+    ]},
+    { "id": "music", "title": "音乐", "kind": "grid", "filters": [
+      { "key": "sort", "label": "排序", "options": [
+        { "value": "date_modified", "label": "最近修改" },
+        { "value": "size", "label": "文件大小" },
+        { "value": "name", "label": "文件名" }
+      ]}
+    ]}
+  ]
+}
